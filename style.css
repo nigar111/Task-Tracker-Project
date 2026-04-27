@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.tracker-card {
+    background-color: #fff;
+    width: 343px;       
+    min-height: 250px;    
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border: 1.5px solid #C4C4C4;
+    display: flex;       
+    flex-direction: column;
+}
+
+.card-white {
+    padding: 20px 30px 40px 30px;
+    flex-grow: 1;         
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+}
+
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+    max-height: 300px;   
+    overflow-y: auto;
+    padding-right: 5px;   
+}
+
+.yellow-bar {
+    background-color:#E5A52F; 
+    height: 30px;
+}
+
+
+.header-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header-section h1 {
+    font-size: 28px;
+    margin-top: 15px;
+    color: #000;
+    
+}
+
+.sort-section {
+    display: flex;
+    justify-content: flex-end; 
+    margin-bottom: 1px;       
+    padding-right: 2px;        
+}
+
+#sort-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;               
+    display: flex;
+    align-items: center;
+}
+
+#sort-btn img {
+    display: block;
+}
+
+.task-list.has-tasks {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 20px 15px;
+    background-color: #fff;
+}
+
+.task-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 16px;
+}
+
+.task-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.task-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.input-wrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.task-input {
+    width: 100%;
+    padding: 12px 40px 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    height: 53px;
+}
+
+.task-input:focus {
+    border-color: #8b46e6;
+}
+
+.cancel-new-btn {
+    position: absolute;
+    right: 10px;
+}
+
+.purple-footer {
+    display: flex;
+    justify-content: center;
+}
+
+#main-add-btn {
+    background-color: #833AE0;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 0 50px 0 0; 
+    height: 44px; 
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.plus-circle {
+    background-color: #9953F1;
+    width: 44px; 
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+
+@media screen and (min-width: 375px) and (max-width: 600px) {
+    .tracker-card {
+        width: 343px;
+        min-height: 250px;
+    }
+}
+
+
+@media screen and (min-width: 601px) and (max-width: 990px) {
+    .tracker-card {
+        width: 450px;    
+        min-height: 300px;
+    }
+}
+
+
+@media screen and (min-width: 991px) and (max-width: 1441px) {
+    .tracker-card {
+        width: 550px;
+        min-height: 350px;
+    }
+    .header-section h1 {
+        font-size: 32px; 
+    }
+}
