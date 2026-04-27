@@ -48,6 +48,9 @@ body {
     background-color:#E5A52F; 
     height: 30px;
 }
+.icon-btn:hover img {
+    filter: invert(27%) sepia(90%) saturate(1500%) hue-rotate(255deg) brightness(80%) contrast(100%);
+}
 
 
 .header-section {
